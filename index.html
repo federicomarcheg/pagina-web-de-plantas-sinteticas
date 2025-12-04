@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tienda Plantas Sintéticas</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Plantas Sintéticas • VerdeFalso</h1>
+        <div class="top-controls">
+            <input id="search" placeholder="Buscar plantas, categorías, características..." />
+            <select id="zone-select">
+                <option value="">Seleccioná zona (para envío)</option>
+                <option value="capital">Capital Federal</option>
+                <option value="oeste">Zona Oeste</option>
+                <option value="latam">Envío LATAM</option>
+            </select>
+            <button id="btn-cart">Carrito (<span id="cart-count">0</span>)</button>
+        </div>
+    </header>
+
+    <main>
+        <aside class="filters">
+            <h3>Filtros</h3>
+            <label>Categoría</label>
+            <select id="filter-category">
+                <option value="">Todas</option>
+            </select>
+
+            <label>Tipo</label>
+            <select id="filter-type">
+                <option value="">Todos</option>
+                <option value="interior">Interior</option>
+                <option value="exterior">Exterior</option>
+                <option value="decorativo">Decorativo</option>
+            </select>
+
+            <label>Precio (ARS)</label>
+            <input id="price-min" type="number" placeholder="mín" />
+            <input id="price-max" type="number" placeholder="máx" />
+
+            <button id="apply-filters">Aplicar filtros</button>
+            <button id="reset-filters">Reset</button>
+
+            <div class="geo">
+                <h4>Geolocalización</h4>
+                <button id="btn-geo">Detectar mi ubicación</button>
+                <p id="geo-result"></p>
+            </div>
+        </aside>
+
+        <section class="content">
+            <div id="product-list" class="grid"></div>
+
+            <div id="product-detail" class="product-page hidden"></div>
+
+            <div id="cart-modal" class="cart-modal hidden">
+                <h3>Tu carrito</h3>
+                <div id="cart-items"></div>
+                <div id="cart-totals"></div>
+                <button id="checkout-btn">Finalizar compra (simulado)</button>
+                <button id="close-cart">Cerrar</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>©️ VerdeFalso - Plantas sintéticas. Envíos Zona Oeste y Capital Federal. Pago con MercadoPago (próximamente).
+        </p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

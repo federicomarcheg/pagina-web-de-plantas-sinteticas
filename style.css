@@ -1,0 +1,160 @@
+:root {
+    --accent: #2e8b57;
+    --muted: #666;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: #f7f7f7;
+    color: #222
+}
+
+header {
+    background: white;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .06)
+}
+
+header h1 {
+    margin: 0;
+    font-size: 20px
+}
+
+.top-controls {
+    display: flex;
+    gap: 8px;
+    align-items: center
+}
+
+.top-controls input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    width: 320px
+}
+
+.top-controls select,
+.top-controls button {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer
+}
+
+main {
+    display: flex;
+    gap: 18px;
+    padding: 18px
+}
+
+.filters {
+    width: 260px;
+    background: white;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .04)
+}
+
+.content {
+    flex: 1
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px
+}
+
+.card {
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, .04);
+    display: flex;
+    flex-direction: column
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px
+}
+
+.card h4 {
+    margin: 8px 0 4px;
+    font-size: 16px
+}
+
+.card p {
+    margin: 0 0 8px;
+    color: var(--muted);
+    font-size: 13px
+}
+
+.card .price {
+    font-weight: 700;
+    color: var(--accent);
+    margin-top: auto
+}
+
+.btn {
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: none;
+    background: var(--accent);
+    color: white;
+    cursor: pointer
+}
+
+.hidden {
+    display: none
+}
+
+.product-page {
+    background: white;
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, .05)
+}
+
+.product-page img {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 6px
+}
+
+.product-page .meta {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+    flex-wrap: wrap
+}
+
+.cart-modal {
+    position: fixed;
+    right: 20px;
+    top: 80px;
+    width: 360px;
+    background: white;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, .12)
+}
+
+footer {
+    padding: 12px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px
+}
